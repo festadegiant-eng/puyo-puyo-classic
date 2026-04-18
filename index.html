@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PUYO PUYO CLASSIC</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-wrapper">
+
+        <!-- Left Panel -->
+        <aside class="side-panel left-panel">
+            <div class="panel-block">
+                <div class="panel-label">SCORE</div>
+                <div class="panel-value" id="score">000000</div>
+            </div>
+            <div class="panel-block">
+                <div class="panel-label">MAX CHAIN</div>
+                <div class="panel-value" id="max-chain">0</div>
+            </div>
+            <div class="panel-block">
+                <div class="panel-label">CONTROLS</div>
+                <div class="controls-hint">
+                    <span>← →</span><span>Move</span>
+                    <span>↓</span><span>Soft Drop</span>
+                    <span>↑</span><span>Hard Drop</span>
+                    <span>X / Spc</span><span>Rotate R</span>
+                    <span>Z</span><span>Rotate L</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Game Board -->
+        <main class="board-container">
+            <div id="chain-display"></div>
+            <div id="board"></div>
+
+            <!-- Start Overlay -->
+            <div class="overlay visible" id="overlay-start">
+                <div class="overlay-content">
+                    <h1 class="game-title">PUYO PUYO<br><span>CLASSIC</span></h1>
+                    <button id="start-btn" class="btn-primary">START GAME</button>
+                </div>
+            </div>
+
+            <!-- Game Over Overlay -->
+            <div class="overlay" id="overlay-gameover">
+                <div class="overlay-content">
+                    <h2>GAME OVER</h2>
+                    <p class="final-label">FINAL SCORE</p>
+                    <p class="final-score" id="final-score">0</p>
+                    <button id="retry-btn" class="btn-primary">RETRY</button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Right Panel -->
+        <aside class="side-panel right-panel">
+            <div class="panel-block">
+                <div class="panel-label">NEXT</div>
+                <div class="preview-pair" id="next-puyo"></div>
+            </div>
+            <div class="panel-block">
+                <div class="panel-label">NEXT NEXT</div>
+                <div class="preview-pair small" id="nextnext-puyo"></div>
+            </div>
+        </aside>
+
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
